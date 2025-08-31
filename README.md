@@ -1,1 +1,2 @@
-# fruit-damage-robot
+# Fruit-Damage-Detection-Robot
+This project is a fruit and plant damage detection robot using Arduino and ESP32. It's a group project for my bachelor's mechatronics course. The robot could be controlled by a phone from afar using a local server. It took pictures of the plants and we analyzed the pictures using models trained on available datasets on Kaggle. The scope of the project was for a simple smart addition to farming and agriculture processes.  I've put the report and presentation of the project in the repository. They are in English and include photos of codes, results, and metrics.
